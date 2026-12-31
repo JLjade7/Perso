@@ -542,3 +542,23 @@ body.is-login .bottomnav, body.is-login .sidebar { display: none; }
 .login-card h1 { margin-bottom: 4px; }
 .login-card .form { margin-top: 18px; }
 .login-card .error:empty { display: none; }
+
+/* ===== Livre ===== */
+.book-go { display: inline-flex; align-items: center; text-decoration: none; margin-bottom: 18px; }
+.book-ch { display: flex; align-items: center; gap: 12px; padding: 11px 8px; border-radius: 8px; text-decoration: none; border-top: 1px solid var(--border); }
+.book-part h2 + .book-ch { border-top: 0; }
+.book-ch:hover { background: var(--hover); }
+.book-n { width: 26px; text-align: right; color: var(--muted); font-variant-numeric: tabular-nums; }
+.book-ok { color: var(--pos); font-weight: 700; }
+.book-bar { display: flex; align-items: center; justify-content: space-between; max-width: 680px; margin: 0 auto 20px; }
+.book-bar .btn, .book-nav .btn { display: inline-flex; align-items: center; text-decoration: none; }
+.book { max-width: 680px; margin: 0 auto; font-family: "Iowan Old Style", Palatino, Georgia, serif; line-height: 1.7; overflow-wrap: break-word; }
+.book h1 { font-size: 1.75em; margin-bottom: 1.1em; text-wrap: balance; }
+.book h2 { font-size: 1.15em; text-align: center; color: var(--muted); margin: 2.4em 0 1.2em; }
+.book p { margin: 0 0 .95em; }
+.book .book-kicker { color: var(--muted); font-size: .8em; margin-bottom: .2em; }
+.book figure { margin: 1.8em 0; }
+.book img { display: block; width: 100%; height: auto; border-radius: 12px; }
+.book-sep { text-align: center; color: var(--muted); margin: 1.8em 0; }
+.book-nav { display: flex; justify-content: space-between; gap: 10px; max-width: 680px; margin: 40px auto 0; }
+@media (max-width: 760px) { .bottomnav .nav-item { font-size: 9.5px; } }

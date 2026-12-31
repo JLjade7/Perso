@@ -1,0 +1,13 @@
+{
+  "titre": "L’Or des fêlures",
+  "sousTitre": "L’histoire de Laïa et Kakashi",
+  "note": "Fanfiction inspirée de Naruto, le manga de Masashi Kishimoto. Laïa est un personnage original.",
+  "parties": [
+    { "titre": "Première partie : Le retour", "chapitres": [
+      { "n": 1, "titre": "Le retour de Laïa" },
+      { "n": 2, "titre": "Sous la balançoire" },
+      { "n": 3, "titre": "Ce que Laïa savait" },
+      { "n": 4, "titre": "Trois jours de course" }
+    ] }
+  ]
+}
