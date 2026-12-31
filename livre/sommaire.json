@@ -118,6 +118,135 @@
      "titre": "La fête des lanternes"
     }
    ]
+  },
+  {
+   "titre": "Cinquième partie : Les deux frères",
+   "chapitres": [
+    {
+     "n": 25,
+     "titre": "Le serpent est mort"
+    },
+    {
+     "n": 26,
+     "titre": "Le dossier"
+    },
+    {
+     "n": 27,
+     "titre": "Celle qui s’enfuit"
+    },
+    {
+     "n": 28,
+     "titre": "L’homme au masque"
+    },
+    {
+     "n": 29,
+     "titre": "Itachi"
+    },
+    {
+     "n": 30,
+     "titre": "La vérité ne console pas"
+    }
+   ]
+  },
+  {
+   "titre": "Sixième partie : La pluie",
+   "chapitres": [
+    {
+     "n": 31,
+     "titre": "Le départ de Jiraiya"
+    },
+    {
+     "n": 32,
+     "titre": "Une glace à deux"
+    },
+    {
+     "n": 33,
+     "titre": "Le jour où le ciel tomba"
+    },
+    {
+     "n": 34,
+     "titre": "Kakashi"
+    },
+    {
+     "n": 35,
+     "titre": "Debout"
+    },
+    {
+     "n": 36,
+     "titre": "La réponse de Naruto"
+    },
+    {
+     "n": 37,
+     "titre": "Revenir"
+    }
+   ]
+  },
+  {
+   "titre": "Septième partie : L’hiver",
+   "chapitres": [
+    {
+     "n": 38,
+     "titre": "Les tentes"
+    },
+    {
+     "n": 39,
+     "titre": "Les cinq Kage"
+    },
+    {
+     "n": 40,
+     "titre": "L’ancien élève"
+    },
+    {
+     "n": 41,
+     "titre": "La veille"
+    }
+   ]
+  },
+  {
+   "titre": "Huitième partie : La guerre",
+   "chapitres": [
+    {
+     "n": 42,
+     "titre": "Une seule armée"
+    },
+    {
+     "n": 43,
+     "titre": "Les morts qui marchent"
+    },
+    {
+     "n": 44,
+     "titre": "Madara"
+    },
+    {
+     "n": 45,
+     "titre": "Sous le masque"
+    },
+    {
+     "n": 46,
+     "titre": "Ceux qui restent debout"
+    },
+    {
+     "n": 47,
+     "titre": "La lune rouge"
+    },
+    {
+     "n": 48,
+     "titre": "L’adieu d’Obito"
+    }
+   ]
+  },
+  {
+   "titre": "Neuvième partie : La paix",
+   "chapitres": [
+    {
+     "n": 49,
+     "titre": "La vallée de la fin"
+    },
+    {
+     "n": 50,
+     "titre": "Le bol"
+    }
+   ]
   }
  ]
 }
