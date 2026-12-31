@@ -1,6 +1,6 @@
 # Mon espace ✨
 
-Mon site perso d'organisation : **Tirelire 🐷**, **Voiture 🚗**, **Notes 📝** et **Wish list 🛍️**.
+Mon site perso d'organisation : **Tirelire 🐷**, **Voiture 🚗**, **Notes 📝**, **Wish list 🛍️** et **Livre 📖**.
 
 - Site statique (HTML, CSS, JavaScript), sans serveur ni compte : hébergé gratuitement avec GitHub Pages.
 - Les données sont enregistrées dans le navigateur de chaque appareil (localStorage).
@@ -17,3 +17,8 @@ Mon site perso d'organisation : **Tirelire 🐷**, **Voiture 🚗**, **Notes �
 python3 -m http.server
 ```
 puis ouvrir http://localhost:8000
+
+## Ajouter un chapitre au livre
+
+1. Écrire le texte dans `livre/05.md` (numéro sur deux chiffres) et les images dans `livre/img/`.
+2. Ajouter son numéro et son titre dans `livre/sommaire.json`.

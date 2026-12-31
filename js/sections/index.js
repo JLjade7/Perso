@@ -14,6 +14,7 @@ import voiture from './voiture.js';
 import notes from './notes.js';
 import calendrier from './calendrier.js';
 import wishlist from './wishlist.js';
+import livre from './livre.js';
 import reglages from './reglages.js';
 
-export const sections = [accueil, tirelire, voiture, notes, calendrier, wishlist, reglages];
+export const sections = [accueil, tirelire, voiture, notes, calendrier, wishlist, livre, reglages];
