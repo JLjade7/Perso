@@ -20,7 +20,7 @@ function toHTML(md) {
   return md.trim().split(/\n\s*\n/).map((b) => {
     const t = b.trim();
     const img = t.match(/^!\[(.*?)\]\((.+?)\)$/);
-    if (img) return `<figure><img src="livre/img/${esc(img[2])}" alt="${esc(img[1])}" width="1200" height="760" loading="lazy" decoding="async"></figure>`;
+    if (img) return `<figure><img src="livre/img/${esc(img[2])}" alt="${esc(img[1])}" width="1200" height="760" loading="lazy" decoding="async" onerror="this.parentNode.remove()"></figure>`;
     if (t.startsWith('## ')) return `<h2>${inline(t.slice(3))}</h2>`;
     if (/^(---|\*\*\*)$/.test(t)) return '<div class="book-sep" aria-hidden="true">✦</div>';
     return `<p>${inline(t.replace(/\n/g, ' '))}</p>`;
